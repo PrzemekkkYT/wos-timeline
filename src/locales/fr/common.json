@@ -15,5 +15,13 @@
     "italian": "Italien",
     "korean": "Coréen",
     "russian": "Russe",
-    "spanish": "Espagnol"
+    "spanish": "Espagnol",
+
+    "notice_title": "Avis du site",
+    "notice_badge": "Archive",
+    "notice_message": "Ce site web n'est plus mis à jour ni maintenu depuis septembre 2026, suite au départ du jeu de l'auteur du site.",
+    "notice_status": "Statut : Inactif",
+    "notice_author": "Auteur : {{author}}",
+    "notice_dismiss": "Compris",
+    "notice_pill": "Avis : Non maintenu"
 }

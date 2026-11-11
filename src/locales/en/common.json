@@ -18,5 +18,13 @@
     "italian": "Italian",
     "korean": "Korean",
     "russian": "Russian",
-    "spanish": "Spanish"
+    "spanish": "Spanish",
+
+    "notice_title": "Website Notice",
+    "notice_badge": "Archive Notice",
+    "notice_message": "This website is no longer being maintained since September 2026, as the website author has left the game.",
+    "notice_status": "Status: Inactive",
+    "notice_author": "Author: {{author}}",
+    "notice_dismiss": "Got it",
+    "notice_pill": "Notice: Not Maintained"
 }

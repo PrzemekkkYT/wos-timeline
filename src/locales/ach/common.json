@@ -15,5 +15,13 @@
     "italian": "crwdns21:0crwdne21:0",
     "korean": "crwdns23:0crwdne23:0",
     "russian": "crwdns25:0crwdne25:0",
-    "spanish": "crwdns27:0crwdne27:0"
+    "spanish": "crwdns27:0crwdne27:0",
+
+    "notice_title": "crwdns301:0Website Noticecrwdne301:0",
+    "notice_badge": "crwdns302:0Archive Noticecrwdne302:0",
+    "notice_message": "crwdns303:0This website is no longer being maintained since September 2026, as the website author has left the game.crwdne303:0",
+    "notice_status": "crwdns304:0Status: Inactivecrwdne304:0",
+    "notice_author": "crwdns305:0Author: {{author}}crwdne305:0",
+    "notice_dismiss": "crwdns306:0Got itcrwdne306:0",
+    "notice_pill": "crwdns307:0Notice: Not Maintainedcrwdne307:0"
 }

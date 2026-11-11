@@ -15,5 +15,13 @@
     "italian": "الإطالية",
     "korean": "الكورية",
     "russian": "الروسية",
-    "spanish": "الإسبانية"
+    "spanish": "الإسبانية",
+
+    "notice_title": "إشعار الموقع",
+    "notice_badge": "أرشيف",
+    "notice_message": "لم يعد يتم تحديث أو صيانة هذا الموقع منذ سبتمبر 2026، وذلك بسبب مغادرة مؤلف الموقع للعبة.",
+    "notice_status": "الحالة: غير نشط",
+    "notice_author": "المؤلف: {{author}}",
+    "notice_dismiss": "فهمت ذلك",
+    "notice_pill": "إشعار: غير محدث"
 }

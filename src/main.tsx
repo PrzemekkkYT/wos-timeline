@@ -5,6 +5,7 @@ import { useTranslation } from "react-i18next";
 
 // components
 import { NavBar } from "@/components/navBar";
+import { NoticePrompt } from "@/components/noticePrompt";
 import { Footer } from "@/components/footer";
 import { Background } from "@/components/background";
 
@@ -29,6 +30,7 @@ function App() {
   return (
     <>
       <NavBar />
+      <NoticePrompt />
       <Background />
       <Switch>
         <Route path="/" component={HomePage} />

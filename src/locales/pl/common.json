@@ -15,5 +15,13 @@
     "italian": "Włoski",
     "korean": "Koreański",
     "russian": "Rosyjski",
-    "spanish": "Hiszpański"
+    "spanish": "Hiszpański",
+
+    "notice_title": "Komunikat",
+    "notice_badge": "Informacja archiwalna",
+    "notice_message": "Ta strona nie jest już rozwijana ani utrzymywana od września 2026 ze względu na odejście autora z gry.",
+    "notice_status": "Status: Nieaktywna",
+    "notice_author": "Autor: {{author}}",
+    "notice_dismiss": "Rozumiem",
+    "notice_pill": "Komunikat: Brak wsparcia"
 }
