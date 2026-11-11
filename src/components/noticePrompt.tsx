@@ -1,16 +1,22 @@
 import { useState } from "preact/hooks";
 import { useTranslation } from "react-i18next";
 import { apiData } from "@/utils/stateApi";
+import { rtlLanguages } from "@/utils/i18n";
 
 export function NoticePrompt() {
   const [isOpen, setIsOpen] = useState(true);
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
 
   const authorName = apiData.value?.setting.authorName ?? "[ONE]Przemekkk";
+  const isRtl = rtlLanguages.includes(i18n.language);
+
+  const positionClass = isRtl
+    ? "top-6 right-5 md:top-7 md:right-12"
+    : "top-6 left-5 md:top-7 md:left-12";
 
   if (!isOpen) {
     return (
-      <div class="fixed top-6 left-5 md:top-7 md:left-12 z-50 animate-fade-down">
+      <div class={`fixed ${positionClass} z-50 animate-fade-down`}>
         <button
           type="button"
           onClick={() => setIsOpen(true)}
@@ -47,11 +53,13 @@ export function NoticePrompt() {
     <aside
       role="region"
       aria-label={t("notice_title")}
-      class="fixed top-6 left-5 md:top-7 md:left-12 z-50 max-w-[calc(100vw-4.5rem)] sm:max-w-md w-full animate-fade-down"
+      class={`fixed ${positionClass} z-50 max-w-[calc(100vw-4.5rem)] sm:max-w-md w-full animate-fade-down`}
     >
       <div class="relative overflow-hidden rounded-2xl bg-slate-900/95 border border-sky-500/30 p-4.5 sm:p-5 shadow-2xl shadow-sky-950/60 backdrop-blur-md">
         {/* Frost and ice glow effects */}
-        <div class="pointer-events-none absolute -top-12 -left-12 size-32 rounded-full bg-sky-500/15 blur-2xl" />
+        <div
+          class={`pointer-events-none absolute -top-12 ${isRtl ? "-right-12" : "-left-12"} size-32 rounded-full bg-sky-500/15 blur-2xl`}
+        />
         <div class="pointer-events-none absolute inset-x-0 top-0 h-px bg-linear-to-r from-transparent via-sky-400/50 to-transparent" />
         <div class="pointer-events-none absolute inset-0 bg-linear-to-br from-sky-500/5 via-transparent to-slate-950/40" />
 
